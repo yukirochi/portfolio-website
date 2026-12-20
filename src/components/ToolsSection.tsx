@@ -30,6 +30,9 @@ type Tool = {
 
 const tools: Tool[] = [
   { name: "Python", logo: siPython },
+  { name: "Excel", mark: "X", markClassName: "text-3xl font-bold tracking-tight text-emerald-700 dark:text-emerald-400" },
+  { name: "Power Query", mark: "PQ", markClassName: "text-xl font-bold tracking-tight text-blue-700 dark:text-blue-400" },
+  { name: "VBA", mark: "VBA", markClassName: "text-lg font-bold tracking-tight text-violet-700 dark:text-violet-400" },
   { name: "PostgreSQL", logo: siPostgresql },
   { name: "NumPy", logo: siNumpy },
   { name: "Scikit-learn", logo: siScikitlearn },

@@ -5,43 +5,29 @@ const projects = [
     name: "PH Weather Pulse",
     repository: "PH_Weather_pipeline",
     description:
-      "A real-time weather pipeline collecting observations from five major Philippine cities and surfacing insights through a dashboard.",
-    technologies: ["Python", "Weather API", "Data Pipeline", "Snowflake"],
+      "An hourly Philippine weather pipeline and live dashboard built with Python, Apache Airflow, PostgreSQL, dbt, Docker, Metabase, and Snowflake.",
+    technologies: ["Python", "Apache Airflow", "PostgreSQL", "dbt", "Docker", "Metabase", "Snowflake"],
+  },
+  {
+    name: "E-commerce Behavior Data Pipeline",
+    repository: "ecommerce_behavior_multi_category_data_pipeline",
+    description:
+      "An e-commerce behavior data pipeline and text-to-SQL dashboard using Python, Apache Airflow, DuckDB, PostgreSQL, dbt, Docker, Streamlit, Plotly, and an LLM API.",
+    technologies: ["Python", "Apache Airflow", "DuckDB", "PostgreSQL", "dbt", "Docker", "Streamlit", "Plotly", "LLM API"],
+  },
+  {
+    name: "Automated Retail Profit & Discount Leak Analysis",
+    repository: "Automated-Retail-Profit-Discount-Leak-Analysis",
+    description:
+      "An automated Superstore BI dashboard that tracks the 20% discount cliff, regional losses, and exports dated executive PDF reports with a single click.",
+    technologies: ["Excel", "Power Query", "VBA", "BI Dashboard"],
   },
   {
     name: "Soil Accommodation Intelligence System",
     repository: "Soil_Accommodation_Intelligence_System",
     description:
-      "A machine learning pipeline for soil monitoring, combining soil-moisture forecasting and fertility classification with continuous inference and model retraining.",
-    technologies: ["Python", "Machine Learning", "Sensors", "Data Pipeline"],
-  },
-  {
-    name: "Soil Moisture Prediction System",
-    repository: "soil_moisture-prediction",
-    description:
-      "A cloud-native data pipeline that uses environmental conditions and historical readings to forecast soil moisture, with data quality checks and predictive analytics.",
-    technologies: ["Python", "Snowflake", "dbt", "scikit-learn", "Docker"],
-  },
-  {
-    name: "King County Housing Price Prediction",
-    repository: "king_county_housing_prediction",
-    description:
-      "An end-to-end machine learning pipeline for housing prices, using Snowflake for warehousing, dbt for transformation, and scikit-learn for model training.",
-    technologies: ["Python", "Snowflake", "dbt", "scikit-learn"],
-  },
-  {
-    name: "Travel Time Prediction System",
-    repository: "travel_time_prediction",
-    description:
-      "A cloud-based data pipeline that collects real-world routing data and predicts travel times using serverless ingestion, transformation, and machine learning.",
-    technologies: ["Python", "Azure Functions", "Snowflake", "dbt", "Docker"],
-  },
-  {
-    name: "Heart Disease Prediction",
-    repository: "heart_disease_prediction",
-    description:
-      "A predictive analytics project that combines partitioned Snowflake data for model training and evaluates factors associated with heart-disease status.",
-    technologies: ["Python", "Snowflake", "Machine Learning"],
+      "A continuous soil-monitoring machine learning pipeline for moisture forecasting and fertility classification using Python, DuckDB, SQLite, Docker, pandas, and pytest.",
+    technologies: ["Python", "Machine Learning", "DuckDB", "SQLite", "Docker", "pandas", "pytest"],
   },
 ]
 
@@ -106,6 +92,17 @@ function ProjectsSection() {
             </ul>
           </article>
         ))}
+      </div>
+      <div className="mt-6 text-center">
+        <a
+          className="inline-flex items-center gap-2 rounded-lg border border-zinc-300 px-4 py-2 text-sm font-medium text-zinc-700 transition-colors hover:border-zinc-500 hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-500 dark:border-zinc-700 dark:text-zinc-300 dark:hover:border-zinc-500 dark:hover:bg-zinc-800"
+          href="https://github.com/yukirochi?tab=repositories"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          View more projects
+          <ArrowUpRight aria-hidden="true" className="size-4" />
+        </a>
       </div>
     </section>
   )

@@ -7,26 +7,30 @@ const experiences = [
     role: "Data Innovation Intern",
     company: "Eskwelabs",
     dates: "Sep 2026 – Nov 2026",
-    location: "Manila, National Capital Region, Philippines · Remote",
+    location: "Remote",
     logo: eskwelabsLogo,
     logoAlt: "Eskwelabs",
     skills: ["Data Analytics", "Data Modeling", "Data Engineering"],
     responsibilities: [
-      "Complete a required project as part of this project-based internship.",
-      "Attend progress check-ins every two weeks through late November.",
+      "Built a local e-commerce data engineering pipeline on a Kaggle dataset of 64+ million event records (approximately 10–12 GB) covering product views, add-to-cart events, and purchases.",
+      "Designed a Medallion Architecture workflow using DuckDB for ingestion, dbt for transformation, PostgreSQL for storage, Docker for containerization, and Apache Airflow for orchestration.",
+      "Modeled the Gold layer as a star schema to support analytics and downstream reporting.",
+      "Developed a credit card fraud detection project by performing exploratory data analysis in Jupyter Notebook and training a Random Forest classifier.",
     ],
   },
   {
-    role: "Machine Learning Intern",
-    company: "FlyRank AI",
-    dates: "Jun 2026 – Sep 2026",
-    location: "Bosnia and Herzegovina · Remote",
+    role: "Machine Learning Engineer Intern (Cohort-Based Capstone Program)",
+    company: "FlyRank",
+    dates: "Jun 2026 – Aug 2026",
+    location: "Remote",
     logo: flyrankLogo,
     logoAlt: "FlyRank AI",
-    skills: ["Data Modeling", "Machine Learning", "Python", "Random Forest"],
+    skills: ["Machine Learning", "Python", "Random Forest", "Model Evaluation"],
     responsibilities: [
-      "Developed the Content Refresh Opportunity Ranking system to prioritize web page updates using traffic and engagement signals.",
-      "Trained a Random Forest model that outperformed the existing rule-based baseline, achieving a Precision@50 of 0.740, up from 0.240.",
+      "Built an end-to-end content refresh ranking system for an editorial pipeline using anonymized web-page metrics.",
+      "Engineered leakage-safe visibility, freshness, and engagement features and evaluated Decision Tree, Logistic Regression, and Random Forest models against a rule-based baseline.",
+      "Achieved 0.740 Precision@50 and 0.750 ROC AUC with Random Forest using a client-aware holdout split, versus baseline scores of 0.240 and 0.627.",
+      "Created a human-in-the-loop reviewer playbook with reason codes and documented the reproducible pipeline and capstone report.",
     ],
     certificate: {
       file: "flyrank-certificate-of-completion-machine-learning-6530af15-9814-42f6-90ce-5c30caf1b8d6.pdf",
@@ -56,7 +60,7 @@ function ExperienceSection() {
       </div>
 
       <ol className="relative ml-3 space-y-8 border-l border-zinc-300 dark:border-zinc-700">
-        {experiences.map((experience, index) => (
+        {experiences.map((experience) => (
           <li className="relative pl-8 sm:pl-10" key={experience.role}>
             <span className="absolute -left-[9px] top-1 flex size-[18px] items-center justify-center rounded-full border-4 border-background bg-zinc-700 dark:bg-zinc-300">
               <span className="size-1 rounded-full bg-white dark:bg-zinc-900" />
@@ -78,11 +82,6 @@ function ExperienceSection() {
                         {experience.company} · Internship
                       </p>
                     </div>
-                    {index === 0 && (
-                      <span className="rounded-full bg-emerald-100 px-2.5 py-1 text-xs font-medium text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
-                        In progress
-                      </span>
-                    )}
                   </div>
 
                   <p className="mt-2 text-sm text-zinc-500 dark:text-zinc-400">

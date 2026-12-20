@@ -257,20 +257,21 @@ function MenubarSubContent({
   )
 }
 
-function MenubarDemo() {
+function MenubarDemo({ isRoadmap = false }: { isRoadmap?: boolean }) {
   const [isOpen, setIsOpen] = React.useState(false)
   const sections = [
-    { label: "Home", href: "#home" },
-    { label: "GitHub", href: "#github-contributions" },
-    { label: "Tools", href: "#tools" },
-    { label: "Experience", href: "#experience" },
-    { label: "Certifications", href: "#certifications" },
-    { label: "Projects", href: "#projects" },
+    { label: "Home", href: isRoadmap ? "/" : "#home" },
+    { label: "GitHub", href: isRoadmap ? "/#github-contributions" : "#github-contributions" },
+    { label: "Tools", href: isRoadmap ? "/#tools" : "#tools" },
+    { label: "Experience", href: isRoadmap ? "/#experience" : "#experience" },
+    { label: "Certifications", href: isRoadmap ? "/#certifications" : "#certifications" },
+    { label: "Projects", href: isRoadmap ? "/#projects" : "#projects" },
+    { label: "Roadmap", href: "/roadmap" },
   ]
 
   return (
     <nav aria-label="Main navigation" className="relative w-fit max-w-full">
-      <div className="hidden w-fit items-center gap-1 rounded-lg border bg-white/80 p-1 dark:bg-zinc-950/80 sm:flex">
+      <div className="hidden w-fit items-center gap-1 rounded-lg border bg-white/80 p-1 dark:bg-zinc-950/80 lg:flex">
         {sections.map(({ label, href }) => (
           <a
             className="whitespace-nowrap rounded-md px-3 py-2 text-sm font-medium text-zinc-600 transition-colors hover:bg-zinc-100 hover:text-zinc-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-500 dark:text-zinc-400 dark:hover:bg-zinc-800 dark:hover:text-zinc-50"
@@ -281,7 +282,7 @@ function MenubarDemo() {
           </a>
         ))}
       </div>
-      <div className="sm:hidden">
+      <div className="lg:hidden">
         <button
           aria-controls="mobile-section-navigation"
           aria-expanded={isOpen}
